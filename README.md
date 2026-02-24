@@ -1,0 +1,2 @@
+# Hello
+build:   docker:     web: Dockerfile run:   web: ./.bin/start.sh
